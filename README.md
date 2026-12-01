@@ -77,8 +77,7 @@ These steps follow Samsung's official USB update procedure for the G32A series.
 4. With the screen on, press the joystick, open the menu, and go to **System → Software Update**.
 5. Confirm the update. It takes a few minutes. Do not turn off the monitor or remove the stick.
    When the update finishes, the monitor turns itself off and on.
-6. Unplug the monitor's power cable, plug it back in, and turn it on.
-7. Check **Menu → Support → Information**: the version should be `MJE-G3227AGLA-1007.0`.
+6. Check **Menu → Support → Information**: the version should be `MJE-G3227AGLA-1007.0`.
 
 If the monitor shows *Check and try again*, it did not find a valid file. Check that the stick is in
 the SERVICE port, is formatted as FAT32, and has the `.bin` file in its root.
